@@ -1,6 +1,6 @@
 # Docker image optimization and non-root runtime
 
-Student: [name], Group: [group]
+Student: Aleksandre Darjania , Group: 11 o'clock
 
 ## Application
 Flask + gunicorn, Python 3.13, port 8000.
