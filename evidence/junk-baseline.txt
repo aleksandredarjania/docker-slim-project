@@ -1,0 +1,17 @@
+total 52
+drwxr-xr-x 1 root root 4096 Dec 26 11:14 .
+drwxr-xr-x 1 root root 4096 Dec 26 11:16 ..
+-rwxr-xr-x 1 root root   24 Dec 26 11:09 .env
+drwxr-xr-x 6 root root 4096 Dec 26 10:51 .git
+-rwxr-xr-x 1 root root   47 Dec 26 11:11 .gitignore
+drwxr-xr-x 2 root root 4096 Dec 26 11:09 .venv
+-rwxr-xr-x 1 root root  232 Dec 26 11:12 Dockerfile.baseline
+-rwxr-xr-x 1 root root   32 Dec 26 11:12 Dockerfile.baseline.dockerignore
+-rwxr-xr-x 1 root root  526 Dec 26 11:11 app.py
+drwxr-xr-x 2 root root 4096 Dec 26 11:09 data
+drwxr-xr-x 2 root root 4096 Dec 26 11:14 evidence
+-rwxr-xr-x 1 root root  132 Dec 26 11:11 requirements.txt
+drwxr-xr-x 2 root root 4096 Dec 26 11:09 test-output
+2.0M	/app/.venv
+4.8M	/app/test-output
+116K	/app/.git

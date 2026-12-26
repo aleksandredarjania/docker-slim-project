@@ -1,0 +1,3 @@
+{"message":"Hello from DevOps project"}
+{"status":"ok"}
+{"visits":1}

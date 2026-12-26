@@ -1,0 +1,7 @@
+FROM python:3.13.13-trixie
+WORKDIR /app
+ENV DATA_DIR=/app/data
+COPY . .
+RUN pip install -r requirements.txt && mkdir -p data
+EXPOSE 8000
+CMD ["gunicorn", "--bind", "0.0.0.0:8000", "--workers", "1", "--no-control-socket", "app:app"]

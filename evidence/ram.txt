@@ -1,0 +1,3 @@
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+27b03e48d058   app-base   0.01%     38.55MiB / 7.616GiB   0.49%     2.84kB / 1.88kB   40.5MB / 180kB   2
+2634f6cbeddf   app-opt    0.02%     45.11MiB / 7.616GiB   0.58%     2.46kB / 1.88kB   26.2MB / 4.1kB   2

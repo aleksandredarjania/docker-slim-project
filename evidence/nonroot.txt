@@ -1,0 +1,14 @@
+uid=10001(app) gid=10001(app) groups=10001(app)
+User=10001:10001 Privileged=false
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+10001               1658                1634                3                   11:23               ?                   00:00:00            /opt/venv/bin/python /opt/venv/bin/gunicorn --bind 0.0.0.0:8000 --workers 1 --no-control-socket app:app
+10001               1682                1658                1                   11:23               ?                   00:00:00            /opt/venv/bin/python /opt/venv/bin/gunicorn --bind 0.0.0.0:8000 --workers 1 --no-control-socket app:app
+drwxr-xr-x 1 root root 4096 Dec 26 11:22 /app
+-rwxr-xr-x 1 root root  526 Dec 26 11:11 /app/app.py
+drwxr-xr-x 1 app  app  4096 Dec 26 11:23 /app/data
+total 20
+drwxr-xr-x 1 root root 4096 Dec 26 11:22 .
+drwxr-xr-x 1 root root 4096 Dec 26 11:23 ..
+-rwxr-xr-x 1 root root  526 Dec 26 11:11 app.py
+drwxr-xr-x 1 app  app  4096 Dec 26 11:23 data
+touch: cannot touch '/app/hack': Permission denied

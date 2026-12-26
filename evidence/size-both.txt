@@ -1,0 +1,4 @@
+IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
+app:baseline    7abde5f2ad3b       1.64GB          426MB   U    
+app:ctx         179afa0d9831        175MB         42.9MB        
+app:optimized   ad53b7b7e8b5        186MB         45.2MB        

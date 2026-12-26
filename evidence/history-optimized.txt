@@ -1,0 +1,19 @@
+IMAGE          CREATED          CREATED BY                                      SIZE      COMMENT
+ad53b7b7e8b5   4 seconds ago    CMD ["gunicorn" "--bind" "0.0.0.0:8000" "--w…   0B        buildkit.dockerfile.v0
+<missing>      4 seconds ago    EXPOSE [8000/tcp]                               0B        buildkit.dockerfile.v0
+<missing>      4 seconds ago    USER 10001:10001                                0B        buildkit.dockerfile.v0
+<missing>      4 seconds ago    RUN /bin/sh -c mkdir data && chown 10001:100…   12.3kB    buildkit.dockerfile.v0
+<missing>      5 seconds ago    COPY /app/app.py . # buildkit                   12.3kB    buildkit.dockerfile.v0
+<missing>      5 seconds ago    COPY /opt/venv /opt/venv # buildkit             8.23MB    buildkit.dockerfile.v0
+<missing>      16 seconds ago   WORKDIR /app                                    8.19kB    buildkit.dockerfile.v0
+<missing>      16 seconds ago   RUN /bin/sh -c groupadd --gid 10001 app     …   49.2kB    buildkit.dockerfile.v0
+<missing>      16 seconds ago   ENV PATH=/opt/venv/bin:/usr/local/bin:/usr/l…   0B        buildkit.dockerfile.v0
+<missing>      7 months ago     CMD ["python3"]                                 0B        buildkit.dockerfile.v0
+<missing>      7 months ago     RUN /bin/sh -c set -eux;  for src in idle3 p…   16.4kB    buildkit.dockerfile.v0
+<missing>      7 months ago     RUN /bin/sh -c set -eux;   savedAptMark="$(a…   40.1MB    buildkit.dockerfile.v0
+<missing>      7 months ago     ENV PYTHON_SHA256=2ab91ff401783ccca64f75d10c…   0B        buildkit.dockerfile.v0
+<missing>      7 months ago     ENV PYTHON_VERSION=3.13.13                      0B        buildkit.dockerfile.v0
+<missing>      7 months ago     ENV GPG_KEY=7169605F62C751356D054A26A821E680…   0B        buildkit.dockerfile.v0
+<missing>      7 months ago     RUN /bin/sh -c set -eux;  apt-get update;  a…   4.94MB    buildkit.dockerfile.v0
+<missing>      7 months ago     ENV PATH=/usr/local/bin:/usr/local/sbin:/usr…   0B        buildkit.dockerfile.v0
+<missing>      7 months ago     # debian.sh --arch 'amd64' out/ 'trixie' '@1…   87.4MB    debuerreotype 0.17
